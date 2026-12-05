@@ -3,6 +3,7 @@ client/node_modules/
 client/dist/
 server/node_modules/
 server/storage/
+storage/
 .env
 __pycache__/
 .venv/
