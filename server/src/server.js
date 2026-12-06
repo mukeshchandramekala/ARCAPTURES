@@ -26,7 +26,7 @@ app.use(helmet({
       imgSrc: ["'self'", 'data:', 'blob:', 'https://images.unsplash.com'],
       styleSrc: ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
       fontSrc: ["'self'", 'data:', 'https://fonts.gstatic.com'],
-      connectSrc: ["'self'"],
+      connectSrc: ["'self'", "https://arcaptures.onrender.com"],
       objectSrc: ["'none'"],
       baseUri: ["'self'"],
       frameAncestors: ["'none'"],
