@@ -9,7 +9,7 @@ import {
   ShieldCheck, Sparkles, Upload, Users, Video, X, Zap,
 } from 'lucide-react';
 
-const API = '/api';
+const API = import.meta.env.VITE_API_URL || '/api';
 const heroImage = 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=88';
 const portfolio = [
   { title: 'The beginning', type: 'Weddings', image: 'photo-1519741497674-611481863552', className: 'tile-tall' },
